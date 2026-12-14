@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Bişir Düşür",
+    "slug": "bisir-dusur",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "bisirdusur",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "az.bisirdusur.app"
+    },
+    "android": {
+      "package": "az.bisirdusur.app"
+    },
+    "plugins": [
+      "expo-image-picker"
+    ],
+    "splash": {
+      "backgroundColor": "#FFF7ED"
+    }
+  }
+}
